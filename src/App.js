@@ -19,7 +19,7 @@ function App() {
       if (!response.ok) {
         throw new Error('The weather service is currently unavailable');
       }
-
+      
       return await response.json();
     } finally {
       clearTimeout(timeout);
@@ -111,7 +111,7 @@ function App() {
 
         {error && <p className="error">{error}</p>}
 
-        {weatherData && (
+        {weatherData && weatherData.current_weather && (
           <div className="weather-info">
             <h2>Current Weather in {resolvedLocation}</h2>
             <div className="weather-details">
