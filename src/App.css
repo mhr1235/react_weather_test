@@ -65,7 +65,8 @@ h1 {
 }
 
 #gradient-title {
-  background: linear-gradient(135deg, #FFEE8C 0%, #b2ebf2 100%);
+  background: linear-gradient(135deg, #FFEE8C 0%, #b2ebf2 50%, #f8bbd0 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
 }
