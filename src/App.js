@@ -95,7 +95,7 @@ function App() {
         className="App-header"
         style={getBackgroundStyle()}
       >
-        <h1>Weather App</h1>
+        <h1><span id="gradient-title">Weather App</span></h1>
         <form onSubmit={handleSearch}>
           <input
             type="text"

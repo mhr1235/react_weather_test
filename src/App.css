@@ -63,3 +63,9 @@
 h1 {
   margin-bottom: 30px;
 }
+
+#gradient-title {
+  background: linear-gradient(135deg, #FFEE8C 0%, #b2ebf2 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
