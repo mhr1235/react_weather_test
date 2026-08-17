@@ -78,7 +78,9 @@ function App() {
   const getBackgroundStyle = () => {
     if (!backgroundImage) {
       return {
-        backgroundImage: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+        backgroundImage: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center'
       };
     }
 
